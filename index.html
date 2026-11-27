@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Il grande libro delle piccole offese · GLPO</title>
+    <meta
+      name="description"
+      content="Un catalogo semiserio delle piccole offese quotidiane."
+    />
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body>
+    <main class="doc" id="inizio">
+      <header class="cover">
+        <p class="kind">Il grande libro delle piccole offese</p>
+        <h1>GLPO</h1>
+        <dl>
+          <dt>Opera</dt>
+          <dd>Catalogo delle scortesie quotidiane</dd>
+          <dt>Edizione</dt>
+          <dd>1.0</dd>
+          <dt>Campo</dt>
+          <dd>AB9000 and friends</dd>
+        </dl>
+        <figure class="scale" aria-labelledby="scala-offese">
+          <figcaption id="scala-offese">Scala delle offese</figcaption>
+          <ol>
+            <li class="severity-1" aria-label="Da 0 a 1 su 10"></li>
+            <li class="severity-2" aria-label="2 su 10"></li>
+            <li class="severity-3" aria-label="3 su 10"></li>
+            <li class="severity-4" aria-label="4 su 10"></li>
+            <li class="severity-5" aria-label="5 su 10"></li>
+            <li class="severity-6" aria-label="6 su 10"></li>
+            <li class="severity-7" aria-label="7 su 10"></li>
+            <li class="severity-8" aria-label="8 su 10"></li>
+            <li class="severity-9" aria-label="9 su 10"></li>
+            <li class="severity-10" aria-label="10 su 10"></li>
+          </ol>
+          <div class="scale-range"><span>0/10</span><span>10/10</span></div>
+        </figure>
+      </header>
+
+      <section>
+        <h2><span>1.0</span> Specifications</h2>
+        <div class="body">
+          <ul class="spec"></ul>
+          <p id="offense-error" role="status" hidden></p>
+        </div>
+      </section>
+
+      <template id="author-template">
+        <section>
+          <h2></h2>
+        </section>
+      </template>
+
+      <template id="offense-template">
+        <article class="offense">
+          <h3 class="entry-label">
+            <span class="offense-color"></span>
+            <time></time>
+          </h3>
+          <div class="body">
+            <blockquote><p></p></blockquote>
+          </div>
+        </article>
+      </template>
+
+      <section>
+        <h2><span>5.0</span> Come contribuire</h2>
+        <div class="body">
+          <ol>
+            <li>
+              <span>
+                Apri il
+                <a href="https://github.com/rcastellotti/glpo">
+                  repository GLPO su GitHub
+                </a>
+                .
+              </span>
+            </li>
+            <li>
+              <span>
+                Per aggiungere un’offesa, crea una nuova voce in
+                <code>offenses.json</code> con un <code>id</code> univoco.
+                Se l’autore è già presente, usa lo stesso valore nel campo
+                <code>author</code>.</span
+              >
+            </li>
+            <li>Invia una pull request per la revisione.</li>
+          </ol>
+        </div>
+      </section>
+
+      <footer class="foot">
+        <span>GLPO · Edizione 1.0</span
+        ><a href="#inizio">Torna in copertina ↑</a>
+      </footer>
+    </main>
+    <script type="module" src="./offenses.js"></script>
+  </body>
+</html>
